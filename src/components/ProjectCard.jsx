@@ -1,10 +1,13 @@
+import useLanguage from '../i18n/useLanguage';
+
 function ProjectCard(props) {
 	const project = props.project;
+	const { t } = useLanguage();
 
 	return (
 		<article className="projectCard">
 			<figure className="projectImage">
-				<img src={project.image} alt={'Screenshot of ' + project.title} loading="lazy" />
+				<img src={project.image} alt={`${t.projects.screenshot} ${project.title}`} loading="lazy" />
 			</figure>
 			<section className="projectBody">
 				<p className={project.liveUrl ? 'status live' : 'status'}>{project.status}</p>
@@ -17,7 +20,7 @@ function ProjectCard(props) {
 				</ul>
 				{project.liveUrl && (
 					<a className="projectLink" href={project.liveUrl} target="_blank" rel="noreferrer">
-						View project <span aria-hidden="true">→</span>
+						{t.projects.viewProject} <span aria-hidden="true">→</span>
 					</a>
 				)}
 			</section>

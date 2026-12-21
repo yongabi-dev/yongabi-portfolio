@@ -1,14 +1,15 @@
 import Reveal from './Reveal';
 import ProjectCard from './ProjectCard';
 import projects from '../data/projects';
+import useLanguage from '../i18n/useLanguage';
 
 function Projects() {
+	const { t } = useLanguage();
+
 	return (
 		<Reveal id="projects">
-			<h2>Projects</h2>
-			<p className="sectionIntro">
-				A selection of my Durham College work. More projects are on the way next semester.
-			</p>
+			<h2>{t.projects.title}</h2>
+			<p className="sectionIntro">{t.projects.intro}</p>
 			<section className="projectGrid">
 				{projects.map((project) => (
 					<ProjectCard key={project.title} project={project} />

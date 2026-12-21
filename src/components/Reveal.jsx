@@ -18,7 +18,7 @@ function Reveal(props) {
 	}, []);
 
 	return (
-		<section id={props.id} ref={ref} className={'section reveal' + (visible ? ' visible' : '')}>
+		<section id={props.id} ref={ref} className={`section reveal${visible ? ' visible' : ''}`}>
 			{props.children}
 		</section>
 	);

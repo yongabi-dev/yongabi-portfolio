@@ -19,11 +19,13 @@ main > section,
 .navBar {
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
+	gap: clamp(12px, 2.5vw, 28px);
 	height: 68px;
 }
 
+/* the logo pushes everything else to the right */
 .logo {
+	margin-right: auto;
 	font-weight: 700;
 	font-size: 1.15rem;
 	color: var(--text);
@@ -60,6 +62,25 @@ main > section,
 	font: 500 0.9rem "Inter", sans-serif;
 	color: var(--text);
 	cursor: pointer;
+}
+
+/* EN/FR switch */
+.langButton {
+	min-width: 48px;
+	padding: 8px 12px;
+	border: 1px solid var(--border);
+	border-radius: 999px;
+	background: var(--bg);
+	font: 600 0.85rem "Inter", sans-serif;
+	letter-spacing: 0.04em;
+	color: var(--text);
+	cursor: pointer;
+	transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.langButton:hover {
+	border-color: var(--text);
+	background-color: var(--surface);
 }
 
 /* Hero */
