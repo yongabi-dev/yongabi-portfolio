@@ -1,24 +1,23 @@
+import { Routes, Route } from 'react-router';
 import Header from './components/Header';
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Experience from './components/Experience';
-import Contact from './components/Contact';
+import Home from './components/Home';
+import CaseStudy from './components/CaseStudy';
+import NotFound from './components/NotFound';
+import ScrollManager from './components/ScrollManager';
 import Footer from './components/Footer';
 import './App.css';
 
 function App() {
 	return (
 		<>
+			<ScrollManager />
 			<Header />
 			<main>
-				<Hero />
-				<About />
-				<Skills />
-				<Projects />
-				<Experience />
-				<Contact />
+				<Routes>
+					<Route path="/" element={<Home />} />
+					<Route path="/projects/:slug" element={<CaseStudy />} />
+					<Route path="*" element={<NotFound />} />
+				</Routes>
 			</main>
 			<Footer />
 		</>

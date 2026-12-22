@@ -12,12 +12,11 @@ function LanguageProvider(props) {
 
 	const t = dictionaries[lang];
 
-	// keep the page language, the tab title and the saved choice in sync
+	// keep the page language and the saved choice in sync (each page sets its own tab title)
 	useEffect(() => {
 		document.documentElement.lang = lang;
-		document.title = t.pageTitle;
 		localStorage.setItem('lang', lang);
-	}, [lang, t]);
+	}, [lang]);
 
 	// switch between English and French
 	const toggleLang = () => {

@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router';
 import useLanguage from '../i18n/useLanguage';
 
 function Header() {
@@ -27,9 +28,10 @@ function Header() {
 	return (
 		<header className="siteHeader">
 			<nav className="navBar" aria-label={t.nav.label}>
-				<a className="logo" href="#top" onClick={closeMenu}>
+				{/* the / in front makes the links work from a case study page too */}
+				<Link className="logo" to="/#top" onClick={closeMenu}>
 					Afu Yongabi<span className="logoDot">.</span>
-				</a>
+				</Link>
 
 				<button
 					className="menuButton"
@@ -43,7 +45,7 @@ function Header() {
 				<ul id="navLinks" className={menuOpen ? 'navLinks open' : 'navLinks'}>
 					{links.map((link) => (
 						<li key={link.href}>
-							<a href={link.href} onClick={closeMenu}>{link.label}</a>
+							<Link to={`/${link.href}`} onClick={closeMenu}>{link.label}</Link>
 						</li>
 					))}
 				</ul>
