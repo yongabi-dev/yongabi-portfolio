@@ -23,6 +23,7 @@ const en = {
 		text: "I'm Afu, a Web Development student at Durham College with eight years of customer-facing experience in banking and fintech. I'm looking for an internship starting in April 2027.",
 		workButton: 'See my work',
 		contactButton: 'Get in touch',
+		avatarLabel: 'Illustrated portrait of Afu',
 	},
 	about: {
 		title: 'About me',

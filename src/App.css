@@ -84,13 +84,30 @@ main > article,
 	background-color: var(--surface);
 }
 
-/* Hero */
+/* Hero: text on the left, avatar on the right */
 .hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) clamp(220px, 28vw, 340px);
+	align-items: center;
+	gap: clamp(32px, 5vw, 64px);
 	padding: 112px 0 96px;
 }
 
-.hero > * {
+.heroIntro {
 	max-width: 780px;
+}
+
+/* Avatar: round, so the hover area is a circle too */
+.avatar {
+	border-radius: 50%;
+}
+
+/* the page listens for the mouse, not the svg inside */
+.avatar object {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1;
+	pointer-events: none;
 }
 
 .kicker {
@@ -601,9 +618,16 @@ main > article,
 
 /* Tablet */
 @media (max-width: 860px) {
+	.hero,
 	.aboutGrid,
 	.projectGrid {
 		grid-template-columns: 1fr;
+	}
+
+	/* the avatar moves above the text */
+	.avatar {
+		order: -1;
+		width: clamp(180px, 45vw, 240px);
 	}
 
 	/* the first card goes back to image on top */

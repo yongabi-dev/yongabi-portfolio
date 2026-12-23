@@ -23,6 +23,7 @@ const fr = {
 		text: "Je m'appelle Afu. J'étudie le développement web au Collège Durham et j'ai huit ans d'expérience auprès de la clientèle dans le secteur bancaire et la fintech. Je cherche un stage à partir d'avril 2027.",
 		workButton: 'Voir mes projets',
 		contactButton: 'Me contacter',
+		avatarLabel: "Portrait illustré d'Afu",
 	},
 	about: {
 		title: 'À propos de moi',
