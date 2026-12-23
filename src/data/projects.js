@@ -47,7 +47,7 @@ const projects = [
 		featured: true,
 		image: '/images/flip-and-fry.jpg',
 		tags: ['React', 'React Router', 'Vite', 'JSON', 'CSS'],
-		liveUrl: null,
+		liveUrl: 'https://flipandfry.yongabi.ca',
 		codeUrl: null,
 		en: {
 			title: 'Flip & Fry',
@@ -87,7 +87,7 @@ const projects = [
 		featured: true,
 		image: '/images/snow-day-dash.jpg',
 		tags: ['JavaScript', 'ES6 classes', 'GSAP', 'Tone.js', 'JSON', 'SVG'],
-		liveUrl: null,
+		liveUrl: 'https://snowdaydash.yongabi.ca',
 		codeUrl: null,
 		en: {
 			title: 'Snow Day Dash',
