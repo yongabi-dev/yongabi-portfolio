@@ -129,7 +129,7 @@ const projects = [
 		featured: true,
 		image: '/images/ymdb.jpg',
 		tags: ['Photoshop', 'Foundation', 'jQuery', 'Sammy.js', 'PHP', 'MySQL'],
-		liveUrl: 'https://projects.yongabi.ca/ymdb/',
+		liveUrl: null,
 		codeUrl: null,
 		en: {
 			title: 'YMDB Movie Database',
@@ -180,8 +180,8 @@ const projects = [
 			overview: 'Fadez & Co was my WordPress project for the whole semester, graded lab by lab. I built it on my computer first, then moved it to a live subdomain with Duplicator. Each lab added something: the theme, the pages, a blog, SEO and finally online booking.',
 			built: [
 				'Made a child theme of Twenty Twenty-Five, so my design changes survive theme updates, and kept it in Git with a GitHub repo.',
-				'Built the Home, About, Services, News and Contact pages, including a blog post on keeping a fade fresh between cuts.',
-				'Added an appointment booking plugin, client reviews and a Meet the Team section on the home page.',
+				'Built the Home, About, Services, News and Contact pages, plus a blog of grooming tips like Beard Care 101.',
+				'Added online booking with a Book a Cut page, client reviews and a section introducing the barbers on the home page.',
 				'Set up SEO titles, descriptions and image alt text across the site.',
 			],
 			challenge: "Out of the box, Twenty Twenty-Five looked like any other WordPress site. I wanted it to feel like a real barbershop, so I restyled it in the child theme with a dark palette, bold headings and hover effects, without touching the parent theme's files.",
@@ -196,8 +196,8 @@ const projects = [
 			overview: "Fadez & Co a été mon projet WordPress de toute la session, évalué laboratoire par laboratoire. Je l'ai d'abord bâti sur mon ordinateur, puis je l'ai déménagé sur un sous-domaine en ligne avec Duplicator. Chaque laboratoire ajoutait quelque chose : le thème, les pages, un blogue, le référencement et enfin la réservation en ligne.",
 			built: [
 				"J'ai créé un thème enfant de Twenty Twenty-Five, pour que mes changements de design survivent aux mises à jour, et je l'ai suivi dans Git avec un dépôt GitHub.",
-				"J'ai bâti les pages Accueil, À propos, Services, Nouvelles et Contact, dont un article de blogue sur l'entretien d'un dégradé entre deux coupes.",
-				"J'ai ajouté une extension de prise de rendez-vous, des avis de clients et une section sur l'équipe à la page d'accueil.",
+				"J'ai bâti les pages Accueil, À propos, Services, Nouvelles et Contact, ainsi qu'un blogue de conseils de soins comme « Beard Care 101 ».",
+				"J'ai ajouté la réservation en ligne avec une page « Book a Cut », des avis de clients et une section qui présente les barbiers à la page d'accueil.",
 				"J'ai configuré les titres SEO, les descriptions et le texte alternatif des images sur tout le site.",
 			],
 			challenge: "Telle quelle, Twenty Twenty-Five ressemblait à n'importe quel site WordPress. Je voulais qu'il ait l'air d'un vrai salon de barbier, alors je l'ai restylé dans le thème enfant avec une palette sombre, des titres audacieux et des effets au survol, sans toucher aux fichiers du thème parent.",
